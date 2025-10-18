@@ -1,0 +1,17 @@
+# app-ads.txt file for ThinkGate POS
+# This file is required by AdMob for app verification
+# Place this file at the root of your website (e.g., https://thinkgate.in/app-ads.txt)
+
+# AdMob Publisher ID: ca-app-pub-4436891775601764
+# App ID: ca-app-pub-4436891775601764~4967037944
+
+# Google AdMob entries
+google.com, pub-4436891775601764, DIRECT, f08c47fec0942fa0
+google.com, pub-4436891775601764, RESELLER, f08c47fec0942fa0
+
+# Additional entries for ThinkGate POS app
+# Replace with your actual publisher ID if different
+google.com, pub-4436891775601764, DIRECT, f08c47fec0942fa0
+
+# Note: This file must be accessible at https://yourdomain.com/app-ads.txt
+# Update the publisher ID (pub-4436891775601764) if it's different in your AdMob account
